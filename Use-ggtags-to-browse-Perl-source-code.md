@@ -1,4 +1,4 @@
-GNU Global with its ``exuberant-ctags`` supports more than 40 languages including Perl.
+GNU Global with ``exuberant-ctags`` supports more than 40 languages including Perl.
 
 * Copy `gtags.conf` to `$HOME/.globalrc`. If Global cannot find the config file, it will fail silently when using ctags backend.
 
