@@ -1,1 +1,1 @@
-1. [Use](https://github.com/leoliu/ggtags/wiki/Use-ggtags-for-browsing-Perl-source-code) `ggtags-mode` for Perl
+1. [Use ggtags-mode for Perl](Use ggtags to browse Perl source code)
