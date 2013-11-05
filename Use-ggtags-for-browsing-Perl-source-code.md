@@ -5,7 +5,7 @@ GNU Global with its ``exuberant-ctags`` supports more than 40 languages includin
 * Set up `cperl-mode` to enable `ggtags-mode`:
   > (defalias 'perl-mode 'cperl-mode) (add-hook 'cperl-mode-hook 'ggtags-mode)
 
-* Now open a perl file in Emacs and `M-.`.
+* Now open a perl file in Emacs and type `M-.`.
 
 * [Optional] Make a script to generate tag files using ctags backend. Here is an example [plgtags](https://gist.github.com/leoliu/7314772)
 
