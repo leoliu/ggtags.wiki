@@ -7,6 +7,6 @@ GNU Global with ``exuberant-ctags`` supports more than 40 languages including Pe
 
 * Now open a perl file in Emacs and type `M-.`.
 
-* [Optional] Set `GTAGSLIBPATH` to point to system Perl @INC path. An example for bash `export GTAGSLIBPATH=$HOME/perl5/lib`. Run `plgtags` in the directory.
-
 * [Optional] Make a script to generate tag files using ctags backend. Here is an example [plgtags](https://gist.github.com/leoliu/7314772)
+
+* [Optional] Set `GTAGSLIBPATH` to point to system Perl @INC path. An example for bash `export GTAGSLIBPATH=$HOME/perl5/lib`. Run `plgtags` in the directory.
