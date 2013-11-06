@@ -1,5 +1,6 @@
+
+* [Install Global](https://github.com/leoliu/ggtags/wiki/Set-up-global-to-use-with-exuberant-ctags) with ctags (trunk version required for ObjectiveC)
+
 * Check if your [exuberant-ctags](http://ctags.sourceforge.net) supports ObjectiveC: `ctags --list-languages | grep ObjectiveC`
 
-* If ObjectiveC is not supported, install exuberant-ctags from trunk. On Mac OS X `brew install --HEAD ctags` will do.
-
-* Copy gtags.conf to `$HOME/.globalrc` and edit it to include ObjectiveC for example `:langmap=ObjectiveC\:.m:\`
+* Edit `$HOME/.globalrc` include ObjectiveC for example `:langmap=ObjectiveC\:.m:\`
