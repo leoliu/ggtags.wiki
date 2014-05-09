@@ -1,0 +1,1 @@
+* [GTAGS in Emacs (Spanish)](http://www.blackhats.es/wordpress/?p=584)
