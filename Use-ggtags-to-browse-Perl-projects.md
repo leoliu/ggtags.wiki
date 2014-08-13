@@ -9,6 +9,6 @@ GNU Global with ``exuberant-ctags`` and ``pygments`` plugin supports more than 4
 
 * Now open a perl file in Emacs and type `M-.`.
 
-* [Optional] Set `GTAGSLIBPATH` to point to system Perl @INC path. An example for bash `export GTAGSLIBPATH=$HOME/perl5/lib`. Run `plgtags` in the directory.
+* [Optional] Set `GTAGSLIBPATH` to point to system Perl @INC path. An example for bash `export GTAGSLIBPATH=$HOME/perl5/lib`. Run `gctags` (from step 1) in the directory.
 
 ![Screenshot: use ggtags.el for perl development](http://i.imgur.com/vUicT7T.png)
