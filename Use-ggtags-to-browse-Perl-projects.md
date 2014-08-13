@@ -1,6 +1,10 @@
-GNU Global with ``exuberant-ctags`` supports more than 40 languages including Perl.
+GNU Global with ``exuberant-ctags`` and ``pygments`` plugin supports more than 40 languages including Perl.
+
+![Screenshot: use ggtags.el for perl development](http://i.imgur.com/vUicT7T.png)
 
 * Install [global with ctags](https://github.com/leoliu/ggtags/wiki/Install-Global-with-support-for-exuberant-ctags)
+
+* Install [pygments](https://github.com/leoliu/ggtags#install-global-and-plugins) which adds support for find references.
 
 * Set up `cperl-mode` to enable `ggtags-mode`:
   > (defalias 'perl-mode 'cperl-mode) (add-hook 'cperl-mode-hook 'ggtags-mode)
