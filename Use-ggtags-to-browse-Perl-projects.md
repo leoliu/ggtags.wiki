@@ -4,7 +4,7 @@ GNU Global with ``exuberant-ctags`` and ``pygments`` plugin supports more than 4
 
 * Install [global with ctags](https://github.com/leoliu/ggtags/wiki/Install-Global-with-support-for-exuberant-ctags)
 
-* Install [pygments](https://github.com/leoliu/ggtags#install-global-and-plugins) which adds support for find references.
+* Install [pygments](https://github.com/leoliu/ggtags#install-global-and-plugins) which adds support for finding references (see the screenshot).
 
 * Set up `cperl-mode` to enable `ggtags-mode`:
   > (defalias 'perl-mode 'cperl-mode) (add-hook 'cperl-mode-hook 'ggtags-mode)
