@@ -2,7 +2,7 @@
 
 * Following the instruction here https://github.com/leoliu/ggtags#install-global-and-plugins to build global with support for `ctags` and `pygments`.
 
-* Configure `ctags` to add support for CFEngine3 by adding the following lines to `~/.ctags`:
+* Configure `ctags` to support CFEngine3 by adding the following lines to `~/.ctags`:
 ```
 --langdef=CFEngine3
 --langmap=CFEngine3:.cf.cf3
