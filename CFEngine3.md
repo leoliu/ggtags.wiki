@@ -1,4 +1,4 @@
-# Set up global with ggtags for CFEngine3
+# Use ggtags-mode for CFEngine3
 
 * Following the instruction here https://github.com/leoliu/ggtags#install-global-and-plugins to build global with support for `ctags` and `pygments`.
 
