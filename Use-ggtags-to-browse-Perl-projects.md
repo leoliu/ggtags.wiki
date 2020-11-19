@@ -1,6 +1,6 @@
-GNU Global with ``exuberant-ctags`` and ``pygments`` plugin supports more than 40 languages including Perl.
+GNU Global with ``universal-ctags`` and ``pygments`` plugin supports more than 40 languages including Perl.
 
-* Install [global with ctags](https://github.com/leoliu/ggtags/wiki/Install-Global-with-support-for-exuberant-ctags)
+* Install [global with ctags](https://github.com/leoliu/ggtags/wiki/Install-Global-with-support-for-universal-ctags)
 
 * Install [pygments](https://github.com/leoliu/ggtags#install-global-and-plugins) which adds support for finding references (see the screenshot).
 
